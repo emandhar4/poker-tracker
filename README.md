@@ -2,7 +2,7 @@
 A full-stack, mobile-optimized web application for managing poker sessions, tracking player buy-ins, and calculating real-time standings.
 
 ### 🚀 Live Demo
-Check it out here: [https://poker-ledger-4054a.web.app/](https://poker-ledger-4054a.web.app/)
+[https://poker-tracker-69fb7.web.app](https://poker-tracker-69fb7.web.app)
 
 ### 🛠️ Tech Stack
 - **Frontend:** React.js (Hooks, UseMemo)
