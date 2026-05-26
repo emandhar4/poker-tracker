@@ -36,3 +36,26 @@
     transform: rotate(360deg);
   }
 }
+/* Prevent iOS zoom on input focus */
+input[type="text"],
+input[type="number"] {
+  font-size: 16px !important;
+}
+
+/* Make it feel like an app (No text selection/highlights) */
+* {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+
+/* Allow selection only in input fields so you can still type */
+input, textarea {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+}
+
+/* Smooth scrolling for the history sidebar */
+.overflow-y-auto {
+  -webkit-overflow-scrolling: touch;
+}
